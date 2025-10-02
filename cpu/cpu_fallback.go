@@ -10,6 +10,8 @@ import (
 	"github.com/shirou/gopsutil/v4/internal/common"
 )
 
+var ClocksPerSec float64
+
 func Times(percpu bool) ([]TimesStat, error) {
 	return TimesWithContext(context.Background(), percpu)
 }
